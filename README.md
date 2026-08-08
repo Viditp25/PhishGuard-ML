@@ -102,3 +102,36 @@ PhishGuard/
 
 ```bash
 pip install -r requirements.txt
+
+## 📈 Results
+
+Four machine learning models were compared:
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- Gradient Boosting
+
+The best-performing model was **Random Forest**.
+
+### Performance
+
+- Accuracy: **97.69%**
+- Precision: **98.04%**
+- Recall: **96.73%**
+- F1 Score: **97.38%**
+- ROC-AUC: **99.64%**
+
+The model was evaluated using an 80/20 stratified train-test split on the UCI Phishing Websites dataset.
+
+## 📊 Explainability
+
+Random Forest feature importance was used to identify the most influential features in the model.
+
+Top features included:
+
+- `sslfinal_state`
+- `url_of_anchor`
+- `web_traffic`
+- `having_sub_domain`
+- `links_in_tags`
